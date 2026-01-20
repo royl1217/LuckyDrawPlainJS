@@ -1,0 +1,65 @@
+body { 
+    margin: 0; /* Remove default margin */ 
+    padding: 0; /* Remove default padding */ 
+    font-family: Arial, sans-serif; /* Set a clean, readable font */
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+header {
+    background: linear-gradient(to right, #4facfe, #00f2fe);
+    padding: 0.5rem 1rem;
+    color: #023047;
+}
+
+main {
+    padding: 0.5rem 1rem;
+    color: #219ebc;
+}
+
+main hr {
+    border-color: #8ecae6;
+    opacity: 0.5;
+}
+
+.centered {
+    text-align: center;
+}
+
+.theme-font-title {
+    color: #219ebc;
+    font-size: 2rem;
+}
+
+.theme-font-content-lg {
+    color: #023047;
+    font-size: 6rem;
+}
+
+.btn-container {
+    margin: 1rem;
+}
+
+.btn {
+    background-color: #ffb703;   /* Green background */
+    border: none;                /* Remove default border */
+    color: white;                /* Text color */
+    padding: 0rem 3rem;          /* Spacing */
+    height: 3rem;
+    text-align: center;          /* Center text */
+    text-decoration: none;       /* Remove underline */
+    display: inline-block;       /* Inline-block element */
+    font-size: 1.5rem;             /* Font size */
+    border-radius: 1.5rem;          /* Rounded corners */
+    cursor: pointer;             /* Pointer on hover */
+    transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #ff5f03;
+}
+
+.btn:active {
+    background-color: #023047;
+}
